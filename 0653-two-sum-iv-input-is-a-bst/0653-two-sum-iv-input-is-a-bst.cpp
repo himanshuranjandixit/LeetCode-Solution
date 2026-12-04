@@ -11,17 +11,21 @@
  */
 class Solution {
 public:
-    bool solve(TreeNode* root, int k,unordered_map<int,int>& mpp){
+unordered_map<int,int>mpp;
+    bool solution(TreeNode* root, int k){
         if(root==NULL) return false;
-        if(mpp.find(k-root->val)!=mpp.end()) return true;
-        mpp[root->val]=1;
-        bool lefty = solve(root->left,k,mpp);
-        bool righty=solve(root->right,k,mpp);
-        return lefty|righty;
+        int val = root->val;
+        if(mpp.find(val)!= mpp.end()) return true;
+        mpp[k-val]=1;
+        bool left=false;
+        bool right =false;
+        if(root->left) left = solution(root->left,k);
+        if(root->right) right = solution(root->right,k);
+        return left | right;
+
     }
     bool findTarget(TreeNode* root, int k) {
-        unordered_map<int,int>mpp;
-        return solve(root,k,mpp);
+        return solution(root,k);
         
     }
 };
