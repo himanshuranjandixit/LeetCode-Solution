@@ -17,10 +17,8 @@ unordered_map<int,int>mpp;
         int val = root->val;
         if(mpp.find(val)!= mpp.end()) return true;
         mpp[k-val]=1;
-        bool left=false;
-        bool right =false;
-        if(root->left) left = solution(root->left,k);
-        if(root->right) right = solution(root->right,k);
+        bool left = solution(root->left,k);
+        bool right = solution(root->right,k);
         return left | right;
 
     }
