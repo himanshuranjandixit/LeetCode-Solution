@@ -1,27 +1,41 @@
 class Solution {
 public:
-    int findCircleNum(vector<vector<int>>& isconnected) {
-        vector<int>vis(isconnected.size(),0);
-        int count=0;
-        for(int i=0;i<vis.size();i++){
-            if(vis[i]==0){
-                queue<int>q;
-                q.push(i);
-                count++;
-                while(!q.empty()){
-                    int val=q.front();
-                    q.pop();
-                    for(int it=0;it<isconnected[val].size();it++){
-                        if(isconnected[val][it]==1 && vis[it]==0){
-                            q.push(it);
-                            vis[it]=1;
-                        }
-                    }
-
+    vector<int>par,sz;
+    void Unite(int u, int v){
+        int pu = find(u);
+        int pv = find(v);
+        if(pu == pv) return;
+        if(sz[pu]<sz[pv]){
+            swap(pu,pv);
+        }
+        par[pv]=pu;
+        sz[pu]+=sz[pv];
+    }
+    int find(int x){
+        if(par[x]==x) return x;
+        return par[x] = find(par[x]);
+    }
+    int findCircleNum(vector<vector<int>>& isConnected) {
+        int n = isConnected.size();
+        par.resize(n);
+        sz.assign(n,1);
+        for(int i=0;i<n;i++){
+            par[i]=i;
+        }
+        for(int i=0;i<n;i++){
+            for(int j=i+1;j<n;j++){
+                if(isConnected[i][j]){
+                    Unite(i,j);
                 }
-
             }
         }
-        return count;
+        int comp =0;
+        for(int i=0;i<n;i++){
+            if(par[i]==i) comp++;
+        }
+        return comp;
+
+
+        
     }
 };
