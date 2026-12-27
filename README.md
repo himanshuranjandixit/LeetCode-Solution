@@ -418,6 +418,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -778,6 +779,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3653-xor-after-range-multiplication-queries-i) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3790-fruits-into-baskets-ii](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3790-fruits-into-baskets-ii) |
+| [3894-traffic-signal-color](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3894-traffic-signal-color) |
 ## Design
 |  |
 | ------- |
@@ -1189,6 +1191,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3830-find-closest-person](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3830-find-closest-person) |
 | [3844-number-of-ways-to-assign-edge-weights-i](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3844-number-of-ways-to-assign-edge-weights-i) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
+| [3894-traffic-signal-color](https://github.com/himanshuranjandixit/LeetCode-Solution/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
